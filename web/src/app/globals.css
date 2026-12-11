@@ -101,21 +101,23 @@ h3 {
   font-family: var(--font-bricolage), var(--font-geist), sans-serif;
 }
 
-button,
-input,
-select {
-  font: inherit;
-}
+@layer base {
+  button,
+  input,
+  select {
+    font: inherit;
+  }
 
-button {
-  color: inherit;
-}
+  button {
+    color: inherit;
+  }
 
-button:focus-visible,
-input:focus-visible,
-select:focus-visible {
-  outline: 3px solid #8b7dff;
-  outline-offset: 2px;
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 3px solid #8b7dff;
+    outline-offset: 2px;
+  }
 }
 
 .app-shell {
